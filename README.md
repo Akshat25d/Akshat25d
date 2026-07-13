@@ -20,11 +20,10 @@
 </div>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=Akshat25d&style=for-the-badge&color=0D1117&labelColor=0D1117" alt="Profile views"/>
   <img src="https://hits.seeyoufarm.com/api/count/incr/badge.svg?url=https%3A%2F%2Fgithub.com%2FAkshat25d&count_bg=%2300C6FF&title_bg=%230D1117&icon=&icon_color=%23E7E7E7&title=visitors&edge_flat=false" alt="Visitor badge"/>
 </p>
 
-
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0D1117,100:0D1117&height=2&width=100%25" width="100%"/>
 
 <br>
 
@@ -208,21 +207,6 @@ Recommendation system that dynamically suggests optimal discounts based on user 
 </tr>
 </table>
 
-<br>
-
-## Open Source
-
-<table align="center" width="100%">
-<tr>
-<td>
-
-<!-- REPLACE: with details of any real contributions, or remove this section -->
-- <!-- REPLACE: Contributed to [Project Name] — brief description of the contribution -->
-
-</td>
-</tr>
-</table>
-
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0D1117,100:0D1117&height=2&width=100%25" width="100%"/>
 
 <br>
@@ -238,5 +222,3 @@ Recommendation system that dynamically suggests optimal discounts based on user 
 <div align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00F0FF,100:0D1117&height=120&section=footer&width=100%"/>
 </div>
-
-<p align="center"><sub><i>"Simplicity is the ultimate sophistication — build things that last, and let the work speak."</i></sub></p>
