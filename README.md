@@ -1,12 +1,4 @@
-<!--
-  ============================================================
-  PREMIUM GITHUB PROFILE README
-  ------------------------------------------------------------
-  Content below is based on your resume (Akshat_Dhumal_Resume-5.pdf).
-  A few placeholders remain — search for <!-- REPLACE: --> comments
-  and fill them in before publishing. See SETUP_GUIDE.md for details.
-  ============================================================
--->
+
 
 <div align="center">
 
