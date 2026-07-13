@@ -39,11 +39,18 @@
 
 ---
 
-### 📈 GitHub Stats
+### 🤝 Let's Connect
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=YOUR-GITHUB-USERNAME&show_icons=true&theme=default&hide_border=true" height="165"/>
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=YOUR-GITHUB-USERNAME&theme=default&hide_border=true" height="165"/>
+  I'm actively exploring opportunities in <b>AI/ML Engineering</b> and <b>Data Analytics</b> — always open to a conversation, a collaboration, or just talking shop about models and data.
+</p>
+
+<p align="center">
+  <a href="mailto:akshatdhumal8@gmail.com"><img src="https://img.shields.io/badge/Say_Hello-akshatdhumal8%40gmail.com-2F80ED?style=for-the-badge&logo=gmail&logoColor=white"/></a>
+</p>
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=Akshat25d&style=for-the-badge&color=2F80ED&label=PROFILE+VIEWS" alt="Profile views"/>
 </p>
 
 ---
