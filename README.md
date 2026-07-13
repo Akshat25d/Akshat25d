@@ -3,7 +3,7 @@
 <h4 align="center">AI/ML Engineer in the Making · Data Analyst · Final Year Engineering Student</h4>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Georgia&size=18&pause=1200&color=2F2F2F&center=true&vCenter=true&width=600&lines=Building+with+data%2C+one+model+at+a+time.;Focused+on+practical%2C+real-world+ML+systems." alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Georgia&size=18&pause=1200&color=E63946&center=true&vCenter=true&width=600&lines=Building+with+data%2C+one+model+at+a+time.;Focused+on+practical%2C+real-world+ML+systems." alt="Typing SVG" />
 </p>
 
 <p align="center">
@@ -45,11 +45,6 @@ I'm currently exploring opportunities in AI/ML Engineering and Data Analytics, a
   <a href="mailto:akshatdhumal8@gmail.com"><img src="https://img.shields.io/badge/akshatdhumal8%40gmail.com-000000?style=flat-square&logo=gmail&logoColor=white"/></a>
   <a href="https://linkedin.com/in/akshat-dhumal"><img src="https://img.shields.io/badge/akshat--dhumal-000000?style=flat-square&logo=linkedin&logoColor=white"/></a>
 </p>
-
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=YOUR-GITHUB-USERNAME&style=flat-square&color=000000&label=Profile+Views" alt="Profile views"/>
-</p>
-
 <br>
 
 <p align="center"><sub>Currently focused on Computer Networks and core CS fundamentals, building steadily toward a career in AI/ML.</sub></p>
