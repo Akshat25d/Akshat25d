@@ -2,36 +2,34 @@
   ============================================================
   PREMIUM GITHUB PROFILE README
   ------------------------------------------------------------
-  Before publishing, replace every placeholder marked with
-  <!-- REPLACE: ... --> comments throughout this file.
-  See SETUP_GUIDE.md for full installation & customization steps.
+  Content below is based on your resume (Akshat_Dhumal_Resume-5.pdf).
+  A few placeholders remain — search for <!-- REPLACE: --> comments
+  and fill them in before publishing. See SETUP_GUIDE.md for details.
   ============================================================
 -->
 
 <div align="center">
 
-<!-- REPLACE: USERNAME with your GitHub username in every URL below -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:0575E6,100:00F0FF&height=220&section=header&text=Akshat%20Dhumal&fontSize=46&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38&desc=AI/ML%20Engineer%20%7C%20Data%20Analyst%20%7C%20Final%20Year%20Engineer&descAlignY=58&descSize=18" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:0575E6,100:00F0FF&height=220&section=header&text=Akshat%20Dhumal&fontSize=46&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38&desc=AI/ML%20Engineer%20%7C%20Data%20Analyst&descAlignY=58&descSize=18" width="100%"/>
 
 </div>
 
 <div align="center">
   <img src="https://raw.githubusercontent.com/Anmol-Baranwal/Cool-GIFs-For-Github/main/emoji/Wave.gif" width="35" alt="wave"/>
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=22&duration=3000&pause=1000&color=00F0FF&center=true&vCenter=true&width=650&lines=Hi%2C+I'm+Akshat+%E2%80%94+welcome+to+my+profile.;I+build+AI%2FML+systems+that+solve+real+problems.;Currently+exploring+Agentic+AI+%26+AutoML+pipelines.;Open+to+SDE+%2F+AI-ML+%2F+Data+roles." alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=22&duration=3000&pause=1000&color=00F0FF&center=true&vCenter=true&width=650&lines=Hi%2C+I'm+Akshat+%E2%80%94+welcome+to+my+profile.;I+build+end-to-end+ML+systems%2C+not+just+notebooks.;From+data+preprocessing+to+REST+API+deployment.;Open+to+AI%2FML+Engineer+%2F+Data+Analyst+roles." alt="Typing SVG" />
 </div>
 
 <div align="center">
 
-<!-- REPLACE: social links -->
+<a href="https://github.com/Akshat25d"><img src="https://img.shields.io/badge/GitHub-0D1117?style=for-the-badge&logo=github&logoColor=00C6FF" /></a>
 <a href="https://linkedin.com/in/akshat-dhumal"><img src="https://img.shields.io/badge/LinkedIn-0D1117?style=for-the-badge&logo=linkedin&logoColor=00C6FF" /></a>
-
 <a href="mailto:akshatdhumal8@gmail.com"><img src="https://img.shields.io/badge/Email-0D1117?style=for-the-badge&logo=gmail&logoColor=00C6FF" /></a>
 
 </div>
 
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=Akshat25d&style=for-the-badge&color=0D1117&labelColor=0D1117" alt="Profile views"/>
-  <img src="https://hits.seeyoufarm.com/api/count/incr/badge.svg?url=https%3A%2F%2Fgithub.com%2FUSERNAME&count_bg=%2300C6FF&title_bg=%230D1117&icon=&icon_color=%23E7E7E7&title=visitors&edge_flat=false" alt="Visitor badge"/>
+  <img src="https://hits.seeyoufarm.com/api/count/incr/badge.svg?url=https%3A%2F%2Fgithub.com%2FAkshat25d&count_bg=%2300C6FF&title_bg=%230D1117&icon=&icon_color=%23E7E7E7&title=visitors&edge_flat=false" alt="Visitor badge"/>
 </p>
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0D1117,100:0D1117&height=2&width=100%25" width="100%"/>
@@ -44,9 +42,9 @@
 <tr>
 <td>
 
-Final-year Bachelor of Engineering student with a CGPA of 9.36, focused on building AI/ML systems and data-driven products that hold up outside a notebook. My interests sit at the intersection of applied machine learning, automation, and clean data engineering — currently spending time with agentic AI frameworks and automated ML pipelines.
+Aspiring AI/ML Engineer and Data Analyst with hands-on experience building machine learning models, AutoML systems, and user-centric applications in Python. I've worked across the full ML pipeline — data preprocessing, feature engineering, model training and evaluation, and deployment through REST APIs and interactive UIs — with Git-based version control throughout.
 
-I care about precision: catching a subtle bug before it ships, questioning an assumption in a dataset, and writing code that the next engineer can actually read. I'm currently preparing to step into an AI/ML Engineer or Data Analyst role, and building this profile as a working log of that journey.
+Currently a Bachelor of Engineering student at Lokmanya Tilak College of Engineering, maintaining a CGPA of 9.36 with no backlogs across any semester. I'm looking to bring this end-to-end ML experience to a production engineering team.
 
 </td>
 </tr>
@@ -63,54 +61,80 @@ I care about precision: catching a subtle bug before it ships, questioning an as
 **Languages**
 
 <img src="https://img.shields.io/badge/Python-0D1117?style=for-the-badge&logo=python&logoColor=00C6FF"/>
-<img src="https://img.shields.io/badge/C++-0D1117?style=for-the-badge&logo=cplusplus&logoColor=00C6FF"/>
-<img src="https://img.shields.io/badge/Java-0D1117?style=for-the-badge&logo=openjdk&logoColor=00C6FF"/>
-<img src="https://img.shields.io/badge/JavaScript-0D1117?style=for-the-badge&logo=javascript&logoColor=00C6FF"/>
 <img src="https://img.shields.io/badge/SQL-0D1117?style=for-the-badge&logo=postgresql&logoColor=00C6FF"/>
 
-**Frameworks & Libraries**
+**ML & Data**
 
-<img src="https://img.shields.io/badge/React-0D1117?style=for-the-badge&logo=react&logoColor=00C6FF"/>
-<img src="https://img.shields.io/badge/Node.js-0D1117?style=for-the-badge&logo=nodedotjs&logoColor=00C6FF"/>
-<img src="https://img.shields.io/badge/Flask-0D1117?style=for-the-badge&logo=flask&logoColor=00C6FF"/>
-<img src="https://img.shields.io/badge/FastAPI-0D1117?style=for-the-badge&logo=fastapi&logoColor=00C6FF"/>
+<img src="https://img.shields.io/badge/scikit--learn-0D1117?style=for-the-badge&logo=scikitlearn&logoColor=00C6FF"/>
 <img src="https://img.shields.io/badge/Pandas-0D1117?style=for-the-badge&logo=pandas&logoColor=00C6FF"/>
 <img src="https://img.shields.io/badge/NumPy-0D1117?style=for-the-badge&logo=numpy&logoColor=00C6FF"/>
 
-**Databases**
+**Frameworks & Tools**
 
+<img src="https://img.shields.io/badge/Flask-0D1117?style=for-the-badge&logo=flask&logoColor=00C6FF"/>
+<img src="https://img.shields.io/badge/Streamlit-0D1117?style=for-the-badge&logo=streamlit&logoColor=00C6FF"/>
+<img src="https://img.shields.io/badge/PyQt-0D1117?style=for-the-badge&logo=qt&logoColor=00C6FF"/>
 <img src="https://img.shields.io/badge/MySQL-0D1117?style=for-the-badge&logo=mysql&logoColor=00C6FF"/>
-<img src="https://img.shields.io/badge/PostgreSQL-0D1117?style=for-the-badge&logo=postgresql&logoColor=00C6FF"/>
-<img src="https://img.shields.io/badge/MongoDB-0D1117?style=for-the-badge&logo=mongodb&logoColor=00C6FF"/>
-<img src="https://img.shields.io/badge/Redis-0D1117?style=for-the-badge&logo=redis&logoColor=00C6FF"/>
-
-**Cloud & DevOps**
-
-<img src="https://img.shields.io/badge/AWS-0D1117?style=for-the-badge&logo=amazonaws&logoColor=00C6FF"/>
-<img src="https://img.shields.io/badge/Azure-0D1117?style=for-the-badge&logo=microsoftazure&logoColor=00C6FF"/>
-<img src="https://img.shields.io/badge/Google_Cloud-0D1117?style=for-the-badge&logo=googlecloud&logoColor=00C6FF"/>
-<img src="https://img.shields.io/badge/Docker-0D1117?style=for-the-badge&logo=docker&logoColor=00C6FF"/>
-<img src="https://img.shields.io/badge/Kubernetes-0D1117?style=for-the-badge&logo=kubernetes&logoColor=00C6FF"/>
 <img src="https://img.shields.io/badge/Git-0D1117?style=for-the-badge&logo=git&logoColor=00C6FF"/>
-<img src="https://img.shields.io/badge/GitHub_Actions-0D1117?style=for-the-badge&logo=githubactions&logoColor=00C6FF"/>
+<img src="https://img.shields.io/badge/GitHub-0D1117?style=for-the-badge&logo=github&logoColor=00C6FF"/>
 
-**AI / ML**
-
-<img src="https://img.shields.io/badge/TensorFlow-0D1117?style=for-the-badge&logo=tensorflow&logoColor=00C6FF"/>
-<img src="https://img.shields.io/badge/PyTorch-0D1117?style=for-the-badge&logo=pytorch&logoColor=00C6FF"/>
-<img src="https://img.shields.io/badge/scikit--learn-0D1117?style=for-the-badge&logo=scikitlearn&logoColor=00C6FF"/>
-<img src="https://img.shields.io/badge/Hugging_Face-0D1117?style=for-the-badge&logo=huggingface&logoColor=00C6FF"/>
-<img src="https://img.shields.io/badge/OpenAI-0D1117?style=for-the-badge&logo=openai&logoColor=00C6FF"/>
-<img src="https://img.shields.io/badge/Microsoft_AutoGen-0D1117?style=for-the-badge&logo=microsoft&logoColor=00C6FF"/>
-
-**IDEs & Tools**
+**IDEs**
 
 <img src="https://img.shields.io/badge/VS_Code-0D1117?style=for-the-badge&logo=visualstudiocode&logoColor=00C6FF"/>
 <img src="https://img.shields.io/badge/PyCharm-0D1117?style=for-the-badge&logo=pycharm&logoColor=00C6FF"/>
 <img src="https://img.shields.io/badge/Jupyter-0D1117?style=for-the-badge&logo=jupyter&logoColor=00C6FF"/>
-<img src="https://img.shields.io/badge/IntelliJ_IDEA-0D1117?style=for-the-badge&logo=intellijidea&logoColor=00C6FF"/>
 
 </div>
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0D1117,100:0D1117&height=2&width=100%25" width="100%"/>
+
+<br>
+
+## Selected Projects
+
+<table align="center" width="100%">
+<tr>
+<td width="33%" valign="top">
+
+**Edushield**
+<br><sub>Behavioral-Analysis Exam Proctoring System · 2026</sub>
+
+Desktop-based proctoring system that tracks keyboard and mouse activity patterns to detect suspicious behavior during coding exams, with no audio or video input. Implements anomaly detection to flag potential cheating and a PyQt GUI for live monitoring.
+
+`Python` `PyQt` `scikit-learn` `Behavioral Analysis` `Git`
+
+<!-- REPLACE: link to the Edushield repository -->
+[View Repository](https://github.com/Akshat25d/REPLACE-WITH-REPO-NAME)
+
+</td>
+<td width="33%" valign="top">
+
+**AutoML System**
+<br><sub>Automated End-to-End Model Selection Pipeline · 2025</sub>
+
+Automates model selection, training, and evaluation across multiple scikit-learn algorithms, comparing performance via accuracy and F1-score. RESTful APIs built in Flask handle training and inference requests, version-controlled for reproducible experimentation.
+
+`Python` `Flask` `scikit-learn` `Pandas` `NumPy` `Git`
+
+<!-- REPLACE: link to the AutoML System repository -->
+[View Repository](https://github.com/Akshat25d/REPLACE-WITH-REPO-NAME)
+
+</td>
+<td width="33%" valign="top">
+
+**Dynamic Discount Recommender**
+<br><sub>Behavior-Based Pricing Engine · 2025</sub>
+
+Recommendation system that dynamically suggests optimal discounts based on user behavior and purchase patterns queried via SQL, with data preprocessing and feature engineering to improve accuracy. Interactive Streamlit UI makes model output accessible to non-technical stakeholders.
+
+`Python` `Streamlit` `scikit-learn` `SQL`
+
+<!-- REPLACE: link to the Dynamic Discount Recommender repository -->
+[View Repository](https://github.com/Akshat25d/REPLACE-WITH-REPO-NAME)
+
+</td>
+</tr>
+</table>
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0D1117,100:0D1117&height=2&width=100%25" width="100%"/>
 
@@ -120,32 +144,14 @@ I care about precision: catching a subtle bug before it ships, questioning an as
 
 <div align="center">
 
-<!-- REPLACE: USERNAME in every stats URL below -->
-<img src="https://github-readme-stats.vercel.app/api?username=USERNAME&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00F0FF&icon_color=00C6FF&text_color=C9D1D9&count_private=true" width="49%"/>
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=USERNAME&theme=tokyonight&hide_border=true&background=0D1117&ring=00C6FF&fire=00F0FF&currStreakLabel=00F0FF" width="49%"/>
-
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=USERNAME&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00F0FF&text_color=C9D1D9" width="40%"/>
-
-</div>
-
-<div align="center">
-
 **Contribution Graph**
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=USERNAME&theme=react-dark&hide_border=true&bg_color=0D1117&color=00F0FF&line=00C6FF&point=FFFFFF" width="95%"/>
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=Akshat25d&theme=react-dark&hide_border=true&bg_color=0D1117&color=00F0FF&line=00C6FF&point=FFFFFF" width="95%"/>
 
-</div>
+<br><br>
 
-<div align="center">
-
-**Contribution Snake**
-
-<!-- Generated automatically by the GitHub Action in .github/workflows/snake.yml -->
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/USERNAME/USERNAME/output/github-contribution-grid-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/USERNAME/USERNAME/output/github-contribution-grid-snake.svg" />
-  <img alt="github contribution snake animation" src="https://raw.githubusercontent.com/USERNAME/USERNAME/output/github-contribution-grid-snake.svg" width="95%"/>
-</picture>
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=Akshat25d&theme=tokyonight&hide_border=true&background=0D1117&ring=00C6FF&fire=00F0FF&currStreakLabel=00F0FF" width="49%"/>
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Akshat25d&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00F0FF&text_color=C9D1D9" width="46%"/>
 
 </div>
 
@@ -155,32 +161,7 @@ I care about precision: catching a subtle bug before it ships, questioning an as
 
 **Trophies**
 
-<img src="https://github-profile-trophy.vercel.app/?username=USERNAME&theme=darkhub&no-frame=true&no-bg=true&margin-w=8&row=1&column=7" width="95%"/>
-
-</div>
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0D1117,100:0D1117&height=2&width=100%25" width="100%"/>
-
-<br>
-
-## Featured Repositories
-
-<!-- REPLACE: USERNAME and REPO for each card below -->
-<div align="center">
-
-<a href="https://github.com/USERNAME/REPO_ONE">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=USERNAME&repo=REPO_ONE&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00F0FF&icon_color=00C6FF&text_color=C9D1D9" width="45%"/>
-</a>
-<a href="https://github.com/USERNAME/REPO_TWO">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=USERNAME&repo=REPO_TWO&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00F0FF&icon_color=00C6FF&text_color=C9D1D9" width="45%"/>
-</a>
-
-<a href="https://github.com/USERNAME/REPO_THREE">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=USERNAME&repo=REPO_THREE&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00F0FF&icon_color=00C6FF&text_color=C9D1D9" width="45%"/>
-</a>
-<a href="https://github.com/USERNAME/REPO_FOUR">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=USERNAME&repo=REPO_FOUR&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00F0FF&icon_color=00C6FF&text_color=C9D1D9" width="45%"/>
-</a>
+<img src="https://github-profile-trophy.vercel.app/?username=Akshat25d&theme=darkhub&no-frame=true&no-bg=true&margin-w=8&row=1&column=7" width="95%"/>
 
 </div>
 
@@ -194,9 +175,9 @@ I care about precision: catching a subtle bug before it ships, questioning an as
 <tr>
 <td>
 
-- Deepening practical experience with agentic AI frameworks, including multi-agent orchestration with Microsoft AutoGen
-- Building and refining automated machine learning pipelines end-to-end, from data ingestion to deployment
-- Strengthening core computer science fundamentals — Computer Networks, Operating Systems, and DBMS
+- Building further production-grade ML pipelines, extending beyond training into robust deployment and monitoring
+- Strengthening backend fundamentals around REST API design and database-driven applications
+- Refining core computer science fundamentals — Computer Networks, Operating Systems, and DBMS
 - Preparing for interviews and technical assessments for AI/ML Engineer and Data Analyst roles
 
 </td>
@@ -211,10 +192,8 @@ I care about precision: catching a subtle bug before it ships, questioning an as
 <tr>
 <td>
 
-<!-- REPLACE: with your actual achievements -->
-- Maintained a CGPA of 9.36 through six semesters of engineering coursework
-- <!-- REPLACE: hackathon, competition, or leaderboard achievement -->
-- <!-- REPLACE: any academic honor, scholarship, or recognition -->
+- Ranked among top performers in department, with CGPA improving from 8.5 (1st year) to 9.45 (2nd year) to 9.36 (3rd year and ongoing)
+- Completed all semesters to date without any backlogs
 
 </td>
 </tr>
@@ -228,10 +207,10 @@ I care about precision: catching a subtle bug before it ships, questioning an as
 <tr>
 <td>
 
-<!-- REPLACE: with your actual certifications and links -->
-- <!-- REPLACE: Certification Name — Issuing Platform (Year) -->
-- <!-- REPLACE: Certification Name — Issuing Platform (Year) -->
-- <!-- REPLACE: Certification Name — Issuing Platform (Year) -->
+- **Cyber Smart AI Prime — Cyber Suraksha Plus Program** · Cisco CSR × NIIT Foundation × DSCI · April 2026
+- **AI for Business Professionals** · HP LIFE × HP Foundation · August 2025
+- **Data Analytics Job Simulation** · Deloitte (via Forage) · August 2025
+- **Green Skills and Artificial Intelligence — Skills4Future Program** · Edunet Foundation × AICTE × Shell India · March 2025
 
 </td>
 </tr>
@@ -247,7 +226,6 @@ I care about precision: catching a subtle bug before it ships, questioning an as
 
 <!-- REPLACE: with details of any real contributions, or remove this section -->
 - <!-- REPLACE: Contributed to [Project Name] — brief description of the contribution -->
-- <!-- REPLACE: Filed and resolved issues in [Project Name] -->
 
 </td>
 </tr>
@@ -259,7 +237,6 @@ I care about precision: catching a subtle bug before it ships, questioning an as
 
 <div align="center">
 
-<!-- Dynamic quote of the day -->
 <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight" width="60%"/>
 
 </div>
