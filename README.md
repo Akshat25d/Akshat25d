@@ -1,58 +1,55 @@
-<h1 align="center">Hi there, I'm Akshat 👋</h1>
+<h1 align="center">Akshat Dhumal</h1>
 
-<h3 align="center">AI/ML Engineer in the making | Data Analyst | Problem Solver</h3>
+<h4 align="center">AI/ML Engineer in the Making · Data Analyst · Final Year Engineering Student</h4>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=2F80ED&center=true&vCenter=true&width=600&lines=Final+Year+Engineering+Student;AI%2FML+%7C+Data+Analytics+Enthusiast;Always+learning%2C+always+building" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Georgia&size=18&pause=1200&color=2F2F2F&center=true&vCenter=true&width=600&lines=Building+with+data%2C+one+model+at+a+time.;Focused+on+practical%2C+real-world+ML+systems." alt="Typing SVG" />
 </p>
 
 <p align="center">
-  <a href="https://linkedin.com/in/akshat-dhumal"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
-  <a href="mailto:akshatdhumal8@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/></a>
-  <a href="https://YOUR-PORTFOLIO-LINK"><img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white"/></a>
+  <a href="https://linkedin.com/in/akshat-dhumal"><img src="https://img.shields.io/badge/LinkedIn-000000?style=flat-square&logo=linkedin&logoColor=white"/></a>
+  <a href="mailto:akshatdhumal8@gmail.com"><img src="https://img.shields.io/badge/Email-000000?style=flat-square&logo=gmail&logoColor=white"/></a>
+  
 </p>
 
----
+<br>
 
-### 🎯 About Me
+## About
 
-- 🎓 Final-year **Bachelor of Engineering** student at Lokmanya Tilak College of Engineering (CGPA: **9.36**)
-- 🤖 Focused on **AI/ML** and **Data Analytics** — building models, pipelines, and data-driven products
-- 🌱 Sharpening my fundamentals in Computer Networks, OS, DBMS, and Algorithms
-- 💡 Interested in ML systems that solve real, practical problems — not just notebooks that stop at accuracy scores
-- ⚡ Fun fact: I've caught (and fixed) technical errors in my own study material — attention to detail matters to me
+Final-year Bachelor of Engineering student at Lokmanya Tilak College of Engineering, with a CGPA of 9.36. My focus lies in artificial intelligence, machine learning, and data analytics — building models and pipelines that translate into practical, dependable outcomes rather than results confined to a notebook.
 
----
+I take a detail-oriented approach to my work, whether that means refining the accuracy of a model or catching inconsistencies in technical material others might overlook. I'm currently strengthening my foundations across Computer Networks, Operating Systems, DBMS, and core algorithms.
 
-### 🛠️ Tech Stack
+<br>
+
+## Technical Skills
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
-  <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white"/>
-  <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white"/>
-  <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Microsoft_AutoGen-0078D4?style=for-the-badge&logo=microsoft&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Aptitude-2F80ED?style=for-the-badge&logo=brainly&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Python-000000?style=flat-square&logo=python&logoColor=white"/>
+  <img src="https://img.shields.io/badge/SQL-000000?style=flat-square&logo=postgresql&logoColor=white"/>
+  <img src="https://img.shields.io/badge/scikit--learn-000000?style=flat-square&logo=scikit-learn&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Pandas-000000?style=flat-square&logo=pandas&logoColor=white"/>
+  <img src="https://img.shields.io/badge/NumPy-000000?style=flat-square&logo=numpy&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Git-000000?style=flat-square&logo=git&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Microsoft_AutoGen-000000?style=flat-square&logo=microsoft&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Aptitude-000000?style=flat-square&logo=brainly&logoColor=white"/>
 </p>
 
----
+<br>
 
-### 🤝 Let's Connect
+## Connect
 
-<p align="center">
-  I'm actively exploring opportunities in <b>AI/ML Engineering</b> and <b>Data Analytics</b> — always open to a conversation, a collaboration, or just talking shop about models and data.
-</p>
+I'm currently exploring opportunities in AI/ML Engineering and Data Analytics, and welcome conversations around collaboration, roles, or shared interests in this space.
 
 <p align="center">
-  <a href="mailto:akshatdhumal8@gmail.com"><img src="https://img.shields.io/badge/Say_Hello-akshatdhumal8%40gmail.com-2F80ED?style=for-the-badge&logo=gmail&logoColor=white"/></a>
+  <a href="mailto:akshatdhumal8@gmail.com"><img src="https://img.shields.io/badge/akshatdhumal8%40gmail.com-000000?style=flat-square&logo=gmail&logoColor=white"/></a>
+  <a href="https://linkedin.com/in/akshat-dhumal"><img src="https://img.shields.io/badge/akshat--dhumal-000000?style=flat-square&logo=linkedin&logoColor=white"/></a>
 </p>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=Akshat25d&style=for-the-badge&color=2F80ED&label=PROFILE+VIEWS" alt="Profile views"/>
+  <img src="https://komarev.com/ghpvc/?username=YOUR-GITHUB-USERNAME&style=flat-square&color=000000&label=Profile+Views" alt="Profile views"/>
 </p>
 
----
+<br>
 
-<p align="center"><i>📌 Currently deep in Computer Networks & core CS fundamentals — building toward an AI/ML career, one commit at a time.</i></p>
+<p align="center"><sub>Currently focused on Computer Networks and core CS fundamentals, building steadily toward a career in AI/ML.</sub></p>
