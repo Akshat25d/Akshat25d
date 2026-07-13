@@ -32,7 +32,7 @@
   <img src="https://hits.seeyoufarm.com/api/count/incr/badge.svg?url=https%3A%2F%2Fgithub.com%2FAkshat25d&count_bg=%2300C6FF&title_bg=%230D1117&icon=&icon_color=%23E7E7E7&title=visitors&edge_flat=false" alt="Visitor badge"/>
 </p>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0D1117,100:0D1117&height=2&width=100%25" width="100%"/>
+
 
 <br>
 
