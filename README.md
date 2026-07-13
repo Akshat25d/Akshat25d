@@ -19,10 +19,6 @@
 
 </div>
 
-<p align="center">
-  <img src="https://hits.seeyoufarm.com/api/count/incr/badge.svg?url=https%3A%2F%2Fgithub.com%2FAkshat25d&count_bg=%2300C6FF&title_bg=%230D1117&icon=&icon_color=%23E7E7E7&title=visitors&edge_flat=false" alt="Visitor badge"/>
-</p>
-
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0D1117,100:0D1117&height=2&width=100%25" width="100%"/>
 
 <br>
@@ -146,16 +142,6 @@ Recommendation system that dynamically suggests optimal discounts based on user 
 
 </div>
 
-<br>
-
-<div align="center">
-
-**Trophies**
-
-<img src="https://github-profile-trophy.vercel.app/?username=Akshat25d&theme=darkhub&no-frame=true&no-bg=true&margin-w=8&row=1&column=7" width="95%"/>
-
-</div>
-
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0D1117,100:0D1117&height=2&width=100%25" width="100%"/>
 
 <br>
@@ -208,14 +194,6 @@ Recommendation system that dynamically suggests optimal discounts based on user 
 </table>
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0D1117,100:0D1117&height=2&width=100%25" width="100%"/>
-
-<br>
-
-<div align="center">
-
-<img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight" width="60%"/>
-
-</div>
 
 <br>
 
