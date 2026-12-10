@@ -1,11 +1,10 @@
 <p align="center">
-  <img src="hero.svg?v=3" width="100%" alt="Akshat Dhumal, aspiring agentic AI engineer. Architecture of the incident copilot: a supervisor agent sends specialist agents to investigate an alert, writes a report, and waits for human approval.">
+  <img src="banner.svg" width="100%" alt="Akshat Dhumal, aspiring Agentic AI Engineer, Mumbai, India">
 </p>
 
 <p align="center">
   <a href="https://linkedin.com/in/akshat-dhumal"><img src="btn-linkedin.svg?v=3" width="170" alt="LinkedIn"></a>
   <a href="mailto:akshatdhumal8@gmail.com"><img src="btn-email.svg?v=3" width="170" alt="Email me"></a>
-  <a href="https://github.com/Akshat25d/Incident-Copilot"><img src="btn-copilot.svg?v=3" width="170" alt="Incident Copilot"></a>
 </p>
 
 <table align="center">
@@ -19,10 +18,6 @@
 </td>
 </tr>
 </table>
-
-## Now building
-
-The [AI On-Call Incident Copilot](https://github.com/Akshat25d/Incident-Copilot) gathers evidence when production breaks, ranks likely causes with citations, and proposes a fix that only runs after a person approves it. Retrieval is built: on 9 held-out incidents it ranked a correct document first in 5, against 2 for BM25 alone ([report](https://github.com/Akshat25d/Incident-Copilot/blob/main/evals/reports/retrieval_test_final.md)). MCP servers and the multi-agent supervisor come next ([architecture](https://github.com/Akshat25d/Incident-Copilot/blob/main/docs/ARCHITECTURE.md)).
 
 ## Projects
 
@@ -52,11 +47,3 @@ The [AI On-Call Incident Copilot](https://github.com/Akshat25d/Incident-Copilot)
 
 </details>
 
-## Activity
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Akshat25d&bg_color=0F1724&color=EAF1FB&line=5CE1E6&point=FFB454&hide_border=true&radius=12" width="100%" alt="Contribution graph">
-</p>
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=Akshat25d&hide_border=true&background=0F1724&ring=5CE1E6&fire=FFB454&currStreakNum=EAF1FB&sideNums=EAF1FB&currStreakLabel=5CE1E6&sideLabels=93A4BF&dates=93A4BF" alt="Contribution streak">
-</p>
