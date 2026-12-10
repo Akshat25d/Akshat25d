@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/hero.svg" width="100%" alt="Akshat Dhumal, aspiring agentic AI engineer. Architecture of the incident copilot: a supervisor agent sends specialist agents to investigate an alert, writes a report, and waits for human approval.">
+  <img src="hero.svg" width="100%" alt="Akshat Dhumal, aspiring agentic AI engineer. Architecture of the incident copilot: a supervisor agent sends specialist agents to investigate an alert, writes a report, and waits for human approval.">
 </p>
 
 <p align="center">
