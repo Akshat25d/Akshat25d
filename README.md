@@ -10,7 +10,7 @@
 
 <table align="center">
 <tr>
-<td width="380" align="center"><img src="desk.svg" width="360" alt="Pixel-art developer waving from behind a laptop"></td>
+<td width="380" align="center"><img src="terminal.svg" width="360" alt="Terminal typing: Akshat Dhumal, RAG and multi-agent systems, open to Agentic AI roles"></td>
 <td width="420" valign="middle">
 <h3>Hi 👋, I'm Akshat</h3>
 <p>I'm a final-year <b>AI &amp; ML engineering student</b> at Lokmanya Tilak College of Engineering (CGPA 9.36, no backlogs).</p>
