@@ -3,37 +3,38 @@
 </p>
 
 <p align="center">
-  <a href="https://linkedin.com/in/akshat-dhumal"><img src="https://img.shields.io/badge/LinkedIn-0F1724?style=for-the-badge" alt="LinkedIn"></a>
-  <a href="mailto:akshatdhumal8@gmail.com"><img src="https://img.shields.io/badge/Email-0F1724?style=for-the-badge&logo=gmail&logoColor=5CE1E6" alt="Email"></a>
+  <a href="https://linkedin.com/in/akshat-dhumal"><img src="btn-linkedin.svg" width="170" alt="LinkedIn"></a>
+  <a href="mailto:akshatdhumal8@gmail.com"><img src="btn-email.svg" width="170" alt="Email me"></a>
+  <a href="https://github.com/Akshat25d/Incident-Copilot"><img src="btn-copilot.svg" width="170" alt="Incident Copilot"></a>
 </p>
 
-I'm a final-year AI & ML engineering student at Lokmanya Tilak College of Engineering (CGPA 9.36, no backlogs). I've built ML models, an AutoML pipeline and data apps in Python, and I'm now working on RAG and multi-agent systems. I'm looking for an **Agentic AI Engineer** role.
+<table align="center">
+<tr>
+<td width="380" align="center"><img src="desk.svg" width="360" alt="Pixel-art developer waving from behind a laptop"></td>
+<td width="420" valign="middle">
+<h3>Hi 👋, I'm Akshat</h3>
+<p>I'm a final-year <b>AI &amp; ML engineering student</b> at Lokmanya Tilak College of Engineering (CGPA 9.36, no backlogs).</p>
+<p>I've built ML models, an AutoML pipeline and data apps in Python, and I'm now working on RAG and multi-agent systems.</p>
+<p><b>Open to Agentic AI Engineer roles.</b></p>
+</td>
+</tr>
+</table>
 
-## Now building: [AI On-Call Incident Copilot](https://github.com/Akshat25d/Incident-Copilot)
+## Now building
 
-When production breaks, engineers lose time collecting logs, metrics, deploys and runbooks by hand. This assistant is designed to gather that evidence, rank likely causes with citations, and propose a fix that only runs after a person approves it.
-
-- **Retrieval, measured:** on 9 held-out incidents, the selected hybrid setup ranked a correct document first in 5, against 2 for BM25 alone ([report](https://github.com/Akshat25d/Incident-Copilot/blob/main/evals/reports/retrieval_test_final.md)).
-- **Next:** MCP servers and the multi-agent supervisor.
-- **Design:** [architecture](https://github.com/Akshat25d/Incident-Copilot/blob/main/docs/ARCHITECTURE.md) and [scope](https://github.com/Akshat25d/Incident-Copilot/blob/main/docs/SCOPE.md).
+The [AI On-Call Incident Copilot](https://github.com/Akshat25d/Incident-Copilot) gathers evidence when production breaks, ranks likely causes with citations, and proposes a fix that only runs after a person approves it. Retrieval is built: on 9 held-out incidents it ranked a correct document first in 5, against 2 for BM25 alone ([report](https://github.com/Akshat25d/Incident-Copilot/blob/main/evals/reports/retrieval_test_final.md)). MCP servers and the multi-agent supervisor come next ([architecture](https://github.com/Akshat25d/Incident-Copilot/blob/main/docs/ARCHITECTURE.md)).
 
 ## Projects
 
-| Project | What it does | Built with |
-|---|---|---|
-| [**EduShield**](https://github.com/Akshat25d/Edushield) | Proctors coding exams from keyboard, mouse and window activity, with no audio or video | Python, PyQt, scikit-learn |
-| [**Dynamic Discount Recommender**](https://github.com/Akshat25d/Dynamic-Discount-Recommender) | Analyzes sales history and recommends discount levels in an interactive dashboard | Python, Streamlit, scikit-learn |
-| **AutoML Pipeline** | Automates model selection, training and evaluation, served through a REST API | Python, Flask, scikit-learn |
+<p align="center">
+  <a href="https://github.com/Akshat25d/Edushield"><img src="card-edushield.svg" width="32%" alt="EduShield: coding-exam proctoring"></a>
+  <a href="https://github.com/Akshat25d/Dynamic-Discount-Recommender"><img src="card-discount.svg" width="32%" alt="Dynamic Discount Recommender"></a>
+  <img src="card-automl.svg" width="32%" alt="AutoML Pipeline">
+</p>
 
 ## Toolbox
 
-<table>
-<tr><td><b>Languages</b></td><td><img src="https://img.shields.io/badge/C-0F1724?style=flat-square&logo=c&logoColor=5CE1E6" alt="C"> <img src="https://img.shields.io/badge/Python-0F1724?style=flat-square&logo=python&logoColor=5CE1E6" alt="Python"> <img src="https://img.shields.io/badge/SQL-0F1724?style=flat-square&logo=postgresql&logoColor=5CE1E6" alt="SQL"></td></tr>
-<tr><td><b>Agents and RAG</b></td><td><img src="https://img.shields.io/badge/LangChain-0F1724?style=flat-square&logo=langchain&logoColor=5CE1E6" alt="LangChain"> <img src="https://img.shields.io/badge/LangGraph-0F1724?style=flat-square&logo=langgraph&logoColor=5CE1E6" alt="LangGraph"> <img src="https://img.shields.io/badge/LlamaIndex-0F1724?style=flat-square" alt="LlamaIndex"> <img src="https://img.shields.io/badge/AutoGen%20%28basics%29-0F1724?style=flat-square" alt="AutoGen (basics)"> <img src="https://img.shields.io/badge/Chroma%20DB-0F1724?style=flat-square" alt="Chroma DB"> <img src="https://img.shields.io/badge/FAISS-0F1724?style=flat-square" alt="FAISS"></td></tr>
-<tr><td><b>ML and data</b></td><td><img src="https://img.shields.io/badge/scikit--learn-0F1724?style=flat-square&logo=scikitlearn&logoColor=5CE1E6" alt="scikit-learn"> <img src="https://img.shields.io/badge/Pandas-0F1724?style=flat-square&logo=pandas&logoColor=5CE1E6" alt="Pandas"> <img src="https://img.shields.io/badge/NumPy-0F1724?style=flat-square&logo=numpy&logoColor=5CE1E6" alt="NumPy"></td></tr>
-<tr><td><b>Apps and APIs</b></td><td><img src="https://img.shields.io/badge/Flask-0F1724?style=flat-square&logo=flask&logoColor=5CE1E6" alt="Flask"> <img src="https://img.shields.io/badge/Streamlit-0F1724?style=flat-square&logo=streamlit&logoColor=5CE1E6" alt="Streamlit"> <img src="https://img.shields.io/badge/Gradio-0F1724?style=flat-square&logo=gradio&logoColor=5CE1E6" alt="Gradio"> <img src="https://img.shields.io/badge/PyQt-0F1724?style=flat-square&logo=qt&logoColor=5CE1E6" alt="PyQt"> <img src="https://img.shields.io/badge/HTML-0F1724?style=flat-square&logo=html5&logoColor=5CE1E6" alt="HTML"> <img src="https://img.shields.io/badge/CSS-0F1724?style=flat-square&logo=css&logoColor=5CE1E6" alt="CSS"></td></tr>
-<tr><td><b>Workflow</b></td><td><img src="https://img.shields.io/badge/Git-0F1724?style=flat-square&logo=git&logoColor=5CE1E6" alt="Git"> <img src="https://img.shields.io/badge/Claude%20Code-0F1724?style=flat-square&logo=claude&logoColor=5CE1E6" alt="Claude Code"></td></tr>
-</table>
+<p align="center"><img src="toolbox.svg" width="100%" alt="Python, C, SQL, LangChain, LangGraph, LlamaIndex, AutoGen basics, Chroma DB, FAISS, Claude Code, scikit-learn, Pandas, NumPy, Flask, Streamlit, Gradio, PyQt, Git, HTML, CSS"></p>
 
 ## Certifications
 
